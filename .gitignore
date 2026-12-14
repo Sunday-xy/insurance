@@ -1,0 +1,21 @@
+# Python 后端
+backed/.venv/
+backed/__pycache__/
+backed/*.pyc
+backed/.env
+backed/.ipynb_checkpoints/
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.dist/
+frontend/.cache/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 日志、临时文件
+*.log
+*.tmp
+.cache/
